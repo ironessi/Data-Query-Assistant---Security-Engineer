@@ -54,3 +54,5 @@ sm4_decrypted = SM4Crypto.decrypt_cbc(sm4_result['ciphertext'], sm4_key, sm4_res
 # 密钥派生测试
 derived_key, salt = KeyManager.derive_key("MyPassword123")
 ```
+
+可以直接调用
